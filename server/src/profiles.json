@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Jane Doe",
+    "age": "30",
+    "city": "Kyiv",
+    "skills": ["React", "Node.js"],
+    "about": "Full-stack developer with a passion for web technologies.",
+    "rating": 4.5,
+    "photo": null
+  },
+  {
+    "id": 2,
+    "name": "John Smith",
+    "age": "25",
+    "city": "Lviv",
+    "skills": ["TypeScript", "Python"],
+    "about": "Frontend developer experienced in building scalable applications.",
+    "rating": 4,
+    "photo": null
+  },
+  {
+    "id": 3,
+    "name": "Alice Johnson",
+    "age": "35",
+    "city": "Odesa",
+    "skills": ["GraphQL", "React"],
+    "about": "Software engineer specializing in creating efficient APIs.",
+    "rating": 4.4,
+    "photo": null
+  }
+]
